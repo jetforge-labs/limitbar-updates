@@ -3,6 +3,29 @@
     <channel>
         <title>LimitBar</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Mon, 30 Nov 2026 10:16:43 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>LimitBar 1.2.0</h2>
+<ul>
+<li>New: a cleaner panel. Status only shows up when a service has an incident, and the usage rows are easier to scan.</li>
+<li>New: the settings and the update check live in a collapsible Settings section, closed by default, that opens with a smooth animation.</li>
+<li>New: refresh from the "Updated" button next to Settings; Quit moved to the right-click menu of the menu bar icon.</li>
+<li>Improved: when only Claude Code or Codex is installed, the menu bar gauge uses the full circle.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/jetforge-labs/limitbar-updates/releases/download/v1.2.0/LimitBar-1.2.0.dmg" length="3409560" type="application/octet-stream" sparkle:edSignature="J+c5wZAEYMm8uQnTMwfcCPa0BH2/BJZat31DDqP1dZVywEFZ077puWkvMmUMK+yGVCj3yVlg8V05ugBNI2jzBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/jetforge-labs/limitbar-updates/releases/download/v1.2.0/LimitBar11-10.delta" sparkle:deltaFrom="10" length="184086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IEUBKi+oEAvI85giqNn9j2zTouJ1R4Vw4LA9jfR+Nzzw6VKx/p4ykPRiOLhXtvXc53sDGNFcNO/DWWGiaKurDg=="/>
+                <enclosure url="https://github.com/jetforge-labs/limitbar-updates/releases/download/v1.2.0/LimitBar11-9.delta" sparkle:deltaFrom="9" length="230526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="poSbD8jLOJdEwxjzTEytkV6QgrWpo4I8DxbsVMd9jBWHDhDpxjL1unSQuzIQukEPvQ46qOFP2h2V+OEY/HGmCg=="/>
+                <enclosure url="https://github.com/jetforge-labs/limitbar-updates/releases/download/v1.2.0/LimitBar11-8.delta" sparkle:deltaFrom="8" length="230926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4KcyCQbPaxqQwiay54cC8yB1zd86veGEK9rVeZ7Ri1UrA2NNfEnEo+ZJACpNGDRo83F1YWcVLEnduo0JjpHzAw=="/>
+                <enclosure url="https://github.com/jetforge-labs/limitbar-updates/releases/download/v1.2.0/LimitBar11-7.delta" sparkle:deltaFrom="7" length="231762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AmYykSZlFaReqEiNXUHdmby3szy61nk4/YKlXbvWJFjuogOs6ZZeA33V7KBfufRzQ9BSsn/hPxhCROc4fsFWBg=="/>
+                <enclosure url="https://github.com/jetforge-labs/limitbar-updates/releases/download/v1.2.0/LimitBar11-6.delta" sparkle:deltaFrom="6" length="248498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HFWb31w+bD/+nV4jY7PLaHMGtCT2tUpKmm8Jq2LwATJzqQxNzOtVbp1of1G7WBTsQTiVtwCZmrLuHMvJlhcNCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Sat, 07 Nov 2026 17:58:37 +0000</pubDate>
             <sparkle:version>10</sparkle:version>
